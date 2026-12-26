@@ -1,5 +1,5 @@
 # Micro To Nano
-[![Header](https://github.com/user-attachments/assets/8c906e4d-952e-4bb2-9180-fd68775675b8)](https://ali36saadat.github.io/repositories/micro-to-nano)
+[![Header](https://github.com/user-attachments/assets/3261466b-70df-45ac-9a69-d8d9b284c97e)](https://ali36saadat.github.io/repositories/micro-to-nano)
 
 ## Description
 ### MicroGrad
@@ -11,9 +11,8 @@ A character-level autoregressive language model that learns patterns from text a
 ### GPT
 A Generatively Pretrained Transformer (GPT), following the paper "Attention is All You Need" and OpenAI's GPT-2 / GPT-3. [Folder](https://github.com/ali36saadat/micro-to-nano/tree/main/gpt)
 
-## Related Repositories
-**[Large Language Model](https://github.com/ali36saadat/large-language-model)**  
-**[RLHF](https://github.com/ali36saadat/rlhf)**
+### MinBPE
+A minimal implementation of byte-level Byte Pair Encoding (BPE), the tokenization algorithm used in OpenAI's GPT models. [Folder](https://github.com/ali36saadat/micro-to-nano/tree/main/minbpe)
 
 ## Links
  **[COURSE LINK](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)**  
