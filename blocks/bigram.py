@@ -1,3 +1,5 @@
+# From https://github.com/karpathy/ng-video-lecture/blob/master/bigram.py
+
 import torch
 import torch.nn as nn
 from torch.nn import functional as F
